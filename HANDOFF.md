@@ -38,8 +38,7 @@
 3. **Fresh End-to-End Workflow Verification:**
    - Verified clean baseline: 0 orders, ₹0.00 balance.
    - Verified order placement, payment capture, stock deduction from baseline.
-   - Verified immediate return request (₹0 fee cut) and late return calculation (15% restocking fee cut).
-   - Verified admin approval and atomic Store Wallet credit.
+
 
 ## 3. How to Start the Application
 

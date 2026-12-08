@@ -102,34 +102,3 @@ Copy `.env.example` to `.env` to configure optional live API keys:
 # Server Port
 PORT=3000
 
-# Google Gemini API Key (optional for live LLM mode)
-# Obtain from https://aistudio.google.com/
-GEMINI_API_KEY=your_gemini_api_key_here
-GEMINI_MODEL=gemini-2.5-flash
-
-# PayPal Sandbox Credentials (optional for live PayPal popup)
-# Obtain from https://developer.paypal.com/dashboard/applications/sandbox
-PAYPAL_CLIENT_ID=your_paypal_sandbox_client_id_here
-PAYPAL_CLIENT_SECRET=your_paypal_sandbox_client_secret_here
-PAYPAL_CURRENCY=USD
-```
-
----
-
-## 6. Running Tests
-
-AgentCart AI includes a comprehensive 17-point automated integration test suite verifying the database, pricing security, filter logic, AI extraction, and HTTP endpoints:
-
-```bash
-npm test
-```
-
-### Verified Test Cases:
-- Catalog length & 10 required outerwear styles integrity
-- Price, size, color, and local image path verification
-- Search, filter, and price sort accuracy
-- Server-side price recalculation & anti-tampering verification
-- Free delivery rule threshold logic (₹2,000)
-- AI constraint parsing (budget, size, color, occasion) and trade-off detection
-- Order status transition (PENDING -> PAID) in SQLite
-- Live HTTP endpoints (`/`, `/api/config`, `/api/products`, `/api/ai/recommend`, `/api/paypal/create-order`)

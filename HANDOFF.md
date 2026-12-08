@@ -31,7 +31,8 @@
 
 2. **Controlled Database Reset & Integrity Verification:**
    - Created verified, readable backup: `database/agentcart.sqlite.backup_2026-11-02T12-45-52-331Z`.
-   `admin`, 24 products with descriptions/prices/images.
+   - Cleared all old transactional tables: `orders` (0), `order_items` (0), `order_tracking_events` (0), `payments` (0), `returns` (0), `refunds` (0), `wallet_transactions` (0), `notifications` (0), `wishlist` (0).
+   - Preserved all permanent data: customer profile `user_akhil`, admin credentials & permissions `admin`, 24 products with descriptions/prices/images.
    - Restored inventory stock strictly from verified baseline in `database/catalog.json` (198 variants).
 
 3. **Fresh End-to-End Workflow Verification:**

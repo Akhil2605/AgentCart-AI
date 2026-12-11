@@ -130,3 +130,6 @@ npm test
 - Search, filter, and price sort accuracy
 - Server-side price recalculation & anti-tampering verification
 - Free delivery rule threshold logic (₹2,000)
+- AI constraint parsing (budget, size, color, occasion) and trade-off detection
+- Order status transition (PENDING -> PAID) in SQLite
+- Live HTTP endpoints (`/`, `/api/config`, `/api/products`, `/api/ai/recommend`, `/api/paypal/create-order`)

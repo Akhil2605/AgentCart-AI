@@ -57,8 +57,6 @@
 - **Frontend:** Vanilla Modern JavaScript (ES6+), Semantic HTML5, Custom Cyberpunk CSS with CSS Variables & Glassmorphism.
 - **Backend:** Node.js v24 + Express REST API.
 - **Database:** SQLite (`node:sqlite` built-in, zero native compilation required on Windows).
-- **AI Engine:** Google Gemini API (`gemini-2.5-flash` / `gemini-1.5-flash`) via Google AI Studio + Grounded Catalog Heuristic Fallback.
-- **Payments:** Official PayPal Sandbox Checkout API (`/v2/checkout/orders`).
 
 ---
 

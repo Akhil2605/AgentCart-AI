@@ -127,7 +127,3 @@ npm test
 ### Verified Test Cases:
 - Catalog length & 10 required outerwear styles integrity
 - Price, size, color, and local image path verification
-- Search, filter, and price sort accuracy
-- Server-side price recalculation & anti-tampering verification
-- Free delivery rule threshold logic (₹2,000)
-- AI constraint parsing (budget, size, color, occasion) and trade-off detection
